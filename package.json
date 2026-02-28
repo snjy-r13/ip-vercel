@@ -1,0 +1,9 @@
+{
+  "name": "shopassist-pro",
+  "version": "1.0.0",
+  "description": "ShopAssist Pro - E-Commerce Chatbot (Vercel + Postgres)",
+  "private": true,
+  "dependencies": {
+    "@vercel/postgres": "^0.10.0"
+  }
+}
